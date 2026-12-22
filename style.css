@@ -203,3 +203,44 @@ form button {
       transition: transform 0.3s ease;
       margin-bottom: 1em;
     }
+
+/* Final colour and readability improvements */
+
+header {
+    color: #ffffff;
+}
+
+nav a {
+    color: #ffffff;
+}
+
+#theme {
+    color: #ffffff;
+}
+
+footer {
+    color: #ffffff;
+}
+
+#top {
+    color: #ffffff;
+}
+
+#skills {
+    color: var(--text-color);
+}
+
+.projects-card {
+    background-color: var(--card-bg);
+    color: var(--card-text);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.projects-card a {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.projects-card a:hover {
+    text-decoration: underline;
+}
