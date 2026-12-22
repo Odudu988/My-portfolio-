@@ -35,30 +35,33 @@
 
     section {
         padding: 1em;
-    }
+    }
+    
+.card {
+    border: 1px solid lightslategrey;
+    padding: 1em;
+    margin: 1em;
+    border-radius: 8px;
+    background: #f4f4f4;
+    color: #222;
+    box-shadow: 0 0 10px lightblue;
+    transition: transform 0.3s ease;
+}
 
-    #card {
-        border: 1px solid lightslategrey;
-        padding: 1em;
-        margin: 1em;
-        border-radius: 8px;
-        background: #1e1e1e;
-        box-shadow: 0 0 10px lightblue;
-        color: #f0f0f0;
-    }
+.card:hover {
+    transform: translateY(-5px);
+}
+
 
-    #card:hover {
-      transform: scale(1.05);
-    }
-
-    #theme {
-      background: transparent;
-      border: none;
-      color: var(--bg-color);
-      text-align: center;
-      padding: 1em;
-    }
-
+#theme {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 0.7em;
+    cursor: pointer;
+    font-size: 1em;
+}
+
     #top {
       position: fixed;
       bottom: 30px;
@@ -71,15 +74,37 @@
       border-radius: 17px;
       cursor: pointer;
     }
-    @media (max-width: 600px) {
-      nav {
+   
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1em;
+    }
+
+    nav {
         display: flex;
         flex-direction: column;
-      }
-      #card {
-        font-size: 14px;
-      }
+        align-items: center;
+        gap: 0.5em;
     }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .card {
+        font-size: 14px;
+        margin: 0.8em 0;
+    }
+
+    #top {
+        right: 15px;
+        bottom: 15px;
+    }
+}
+
      footer {
         text-align: center;
         padding: 1em;
@@ -117,10 +142,9 @@
       transition: transform 0.3s ease;
      }
 
-     .skill-card :hover {
-      transform: scale(1.05);
-     }
-     
+.skill-card:hover {
+    transform: scale(1.05);
+}
     form {
       max-width: 600px;
       margin: auto;
@@ -132,11 +156,12 @@
       font-weight: bold;
     }
 
-    form input,textarea,button {
-      padding: 0.5em;
-      border: 2px solid #ccc;
-    }
-
+  form input,
+form textarea,
+form button {
+    padding: 0.5em;
+    border: 2px solid #ccc;
+}
     form button {
       background-color: var(--secondary-color);
       color: var(--bg-color);
@@ -146,10 +171,9 @@
       transition: background-color 0.3s;
     }
 
-    form button :hover {
-      background-color: #005ecb;
-    }
-
+   form button:hover {
+    background-color: #005ecb;
+}
     .contact-info {
       text-align: center;
     }
