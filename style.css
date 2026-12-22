@@ -1,9 +1,12 @@
- :root {
-  --bg-color: #fff;
-  --text-color: #000;
-  --primary-color: #0077ff;
-  --secondary-color: rgb(68, 68, 68);
- }
+ 
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --primary-color: #0077ff;
+    --secondary-color: #444444;
+    --card-bg: #f4f4f4;
+    --card-text: #222222;
+}
 
  body {
     font-family: Arial, sans-serif;
@@ -42,8 +45,8 @@
     padding: 1em;
     margin: 1em;
     border-radius: 8px;
-    background: #f4f4f4;
-    color: #222;
+    background: var(--card-bg);
+    color: var(--card-text);
     box-shadow: 0 0 10px lightblue;
     transition: transform 0.3s ease;
 }
